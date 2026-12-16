@@ -1,4 +1,7 @@
-## 👋 Hi there 
+## 👋 Hi there!
+
+
+Nice to meet you! I'm a DevOps Engineer with a background in Cloud Engineering. I enjoy building reliable infrastructure, automating workflows, and finding creative solutions to technical challenges. I'm naturally curious about technology and always looking for opportunities to learn something new. Outside of DevOps, I enjoy building frontend applications just for fun, bringing ideas to life through code and experimenting with new technologies.
 
 <!--
 
@@ -14,14 +17,9 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🔭 I’m currently working on .
+## Currently Doing
+🔭 I’m currently working on: Integrating Backstage as a self-service developer portal to streamline infrastructure provisioning, automate workflows, and improve the developer experience.
 
-Software engineer with a background in DevOps and Cloud Engineering, passionate about building applications, solving problems, and exploring new technologies. 
-I enjoy bringing ideas to life through code and continuously finding new ways to build better things.
-
-⚡ Specialties: .
-
-📫 You can reach me via .
 
 ## 🛠️ Languages and Tools
 <!--
@@ -42,19 +40,17 @@ I enjoy bringing ideas to life through code and continuously finding new ways to
     <td>  <img src="https://github.com/devicons/devicon/blob/master/icons/terraform/terraform-original-wordmark.svg" title="Terraform" alt="Terraform" width="40" height="40"/>
     <td>  <img src="https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/amazonwebservices/amazonwebservices-original.svg" title="Git" **alt="Git" width="40" height="40"/>
     <td>  <img src="https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg" title="Javascript" alt="Docker" width="40" height="40"/>
-    <td>  <img src="https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg" title="React" alt="Docker" width="40" height="40"/>
-  </tr>
 </table>
 
 
 
 
-### Hi! 👋
+## Free time activities
 
 - :zap: Exploring new technologies
 - :zap: Fun Fact: I started using the CLI before I actually knew what it was.
-- :zap: In my free time, I'm either at the gym, playing saxophone or struggling to beat God of War.
-
+- :zap: Playing the Saxophone
+- :zap: Somewhere out in nature
 
 
 
