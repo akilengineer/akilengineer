@@ -2,7 +2,6 @@
 
 
 I'm a DevOps Engineer who enjoys building reliable infrastructure, automating workflows, and finding creative solutions to technical challenges. I'm naturally curious about technology and always looking for opportunities to learn something new. 
-Outside of DevOps, I enjoy building frontend applications, playing the sax, tennis or spending time in nature.
 <!--
 
 Here are some ideas to get you started:
