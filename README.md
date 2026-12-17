@@ -1,8 +1,8 @@
-## 👋 Hi there!
+## 👋Nice to meet you! 
 
 
-Nice to meet you! I'm a DevOps Engineer with a background in Cloud Engineering. I enjoy building reliable infrastructure, automating workflows, and finding creative solutions to technical challenges. I'm naturally curious about technology and always looking for opportunities to learn something new. Outside of DevOps, I enjoy building frontend applications just for fun, bringing ideas to life through code and experimenting with new technologies.
-
+I'm a DevOps Engineer who enjoys building reliable infrastructure, automating workflows, and finding creative solutions to technical challenges. I'm naturally curious about technology and always looking for opportunities to learn something new. 
+Outside of DevOps, I enjoy building frontend applications, playing the sax, tennis or spending time in nature.
 <!--
 
 Here are some ideas to get you started:
@@ -18,8 +18,10 @@ Here are some ideas to get you started:
 -->
 
 ## Currently Doing
-🔭 I’m currently working on: Integrating Backstage as a self-service developer portal to streamline infrastructure provisioning, automate workflows, and improve the developer experience.
+🔭  Researching opportunities to integrate AI into CI/CD workflows and incorporate more advanced AI capabilities into my day-to-day work, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).Researching opportunities to integrate AI into CI/CD workflows, and enhance my work process with more advance use of AI, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).
 
+## Recently Done
+🔭  Explored Backstage, an open-source framework for building internal developer portals that provide engineers with a centralized hub for discovering and managing software, tools, and documentation. Currently developing a proof of concept (POC) to use Backstage to provision and manage the infrastructure for my Rock, Paper, Scissors application.
 
 ## 🛠️ Languages and Tools
 <!--
