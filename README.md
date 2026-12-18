@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 -->
 
 ## Currently Doing
-🔭  Researching opportunities to integrate AI into CI/CD workflows and incorporate more advanced AI capabilities into my day-to-day work, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).Researching opportunities to integrate AI into CI/CD workflows, and enhance my work process with more advance use of AI, with a focus on workflow optimization, automation, and intelligent pipeline assistance.
+🔭  Researching opportunities to integrate AI into CI/CD workflows and incorporate more advanced AI capabilities into my day-to-day work, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).
 
 ## Recently Done
 🔭 Built a self-service infrastructure platform with Backstage, Terraform and GitHub Actions. A Backstage template generates the Terraform for a static website and opens a pull request. Once it's reviewed and merged, an approval-gated pipeline uses GitHub OIDC (no stored AWS keys) to deploy S3, CloudFront, ACM and Route 53. I used it to deploy my [Rock, Paper, Scissors](https://github.com/akilengineer/RockPaperScissors) game.
