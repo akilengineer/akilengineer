@@ -17,11 +17,14 @@ Here are some ideas to get you started:
 -->
 
 ## Currently Doing
-🔭  Researching opportunities to integrate AI into CI/CD workflows and incorporate more advanced AI capabilities into my day-to-day work, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).Researching opportunities to integrate AI into CI/CD workflows, and enhance my work process with more advance use of AI, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).
+🔭  Researching opportunities to integrate AI into CI/CD workflows and incorporate more advanced AI capabilities into my day-to-day work, with a focus on workflow optimization, automation, and intelligent pipeline assistance. Exploring potential approaches ahead of an upcoming proof of concept (POC).Researching opportunities to integrate AI into CI/CD workflows, and enhance my work process with more advance use of AI, with a focus on workflow optimization, automation, and intelligent pipeline assistance.
 
 ## Recently Done
-🔭  Explored Backstage, an open-source framework for building internal developer portals that provide engineers with a centralized hub for discovering and managing software, tools, and documentation. Currently developing a proof of concept (POC) to use Backstage to provision and manage the infrastructure for my Rock, Paper, Scissors application.
+🔭 Built a self-service infrastructure platform with Backstage, Terraform and GitHub Actions. A Backstage template generates the Terraform for a static website and opens a pull request. Once it's reviewed and merged, an approval-gated pipeline uses GitHub OIDC (no stored AWS keys) to deploy S3, CloudFront, ACM and Route 53. I used it to deploy my [Rock, Paper, Scissors](https://github.com/akilengineer/RockPaperScissors) game.
 
+- 🏗️ [platform-foundation](https://github.com/akilengineer/platform-foundation): Terraform state, GitHub OIDC, IAM roles and reusable pipelines
+- 🧩 [terraform-modules](https://github.com/akilengineer/terraform-modules): versioned S3 and CloudFront modules
+- 🚪 [backstage-self-service](https://github.com/akilengineer/backstage-self-service): the developer portal and infrastructure template
 ## 🛠️ Languages and Tools
 <!--
 <a target="_blank" rel="noopener noreferrer nofollow" href="https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="40" height="40" style="max-width: 100%;"></a>
